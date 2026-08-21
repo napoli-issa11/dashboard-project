@@ -1,4 +1,44 @@
 @import "./variables.scss";
+.recharts-wrapper,
+.recharts-wrapper *,
+.recharts-surface,
+.recharts-surface *,
+.recharts-sector,
+.recharts-layer,
+svg,
+svg *{
+  outline: none !important;
+  outline-style: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+svg[tabindex],
+g[tabindex],
+[tabindex="-1"] {
+  outline: none !important;
+  outline-style: none !important;
+}
+*:focus,
+*:focus-visible,
+*:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+svg:focus,
+svg:focus-visible,
+svg *:focus{
+  outline: none !important;
+  box-shadow: none !important;
+}
+// svg,
+// svg *,
+// path,
+// g,
+// rect,
+// circle {
+//   outline: none !important;
+//   box-shadow: none !important;
+// }
 * {
   margin: 0;
   padding: 0;
