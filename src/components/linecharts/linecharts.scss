@@ -1,0 +1,41 @@
+.lineCharts{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+    .infoCharts{
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+        .info{
+            height: 32px;
+            display: flex;
+            gap: 5px;
+            img{
+            }
+            span{
+            }
+        }
+        .number{
+        }
+    }
+    .lineChartsData{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+        .infoChartLine{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            span{
+                font-weight: bold;
+            }
+        }
+    }
+}

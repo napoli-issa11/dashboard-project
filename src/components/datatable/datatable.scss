@@ -1,0 +1,13 @@
+.action{
+        display: flex;
+        gap: 10px;
+        img{
+             width: 22px;
+            height: 22px;
+        }
+        .view{
+        }
+        .delete{
+        cursor: pointer;
+    }
+}

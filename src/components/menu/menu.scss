@@ -1,0 +1,113 @@
+@import "../../styles/variables.scss";
+.menu{
+    font-size: 12px;
+    width: 200px;
+    @media (max-width: 1300px){
+        font-size: 18px;
+    }
+    @media (max-width: 900px){
+        width: 100px;
+    }
+    @media (max-width: 700px){
+        z-index: 10;
+        width: 200px;
+        height: 100vh;
+        top: 10px;
+        left: 0;
+        max-height: 100vh;
+        overflow-y: auto;
+        scrollbar-width: none;
+    }
+    @media (max-width: 600px){
+        font-size: 8px;
+    }
+    .titles{
+        margin-bottom: 15px;
+        @media (max-width: 1300px){
+            margin-bottom: 25px;
+        }
+        @media (max-width: 700px){
+            margin-bottom: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 150px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .title{
+            color: $soft-color;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            @media (max-width: 1300px){
+                color: $soft-color;
+                text-transform: uppercase;
+                margin-bottom: 20px;
+            }
+            @media (max-width: 1050px){
+                font-size: 14px;
+            }
+            @media (max-width: 900px){
+                font-size: 10px;
+            }
+            @media (max-width: 700px){
+                margin: 0;
+                font-size: 16px;
+                opacity: .5;
+            }
+        }
+        .listTitls{
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            margin-right: 10px;
+            @media (max-width: 1300px){
+                margin-bottom: 15px;
+            }
+            @media (max-width: 1050px){
+                font-size: 14px;
+                width: 80%;
+            }
+            @media (max-width: 900px){
+                width: 25%;
+            }
+            @media (max-width: 700px){
+                margin-bottom: 0;
+                width: 150px;
+                display: flex;
+                justify-content: center;
+                font-size: 24px;
+            }
+            &:hover{
+                background-color: $soft-bg;
+                cursor: pointer;
+                @media (max-width: 1050px){
+                    background-color: $soft-bg;
+                }
+                @media (max-width: 900px){
+                    background-color: transparent;
+                }
+            }
+            img{
+                @media (max-width: 700px){
+                    width: 16px;
+                    height: 16px;
+                }
+            }
+            span{
+                margin-left: 10px;
+                @media (max-width: 1300px){
+                    border-bottom: 0.1px solid $soft-color;
+                }
+                @media (max-width: 900px){
+                    display: none;
+                }
+                @media (max-width: 700px){
+                    display: block;
+                    border: none;
+                    padding: 15px 5px;
+                }
+            }
+        }
+    }
+}

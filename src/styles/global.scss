@@ -1,3 +1,4 @@
+@import "./variables.scss";
 * {
   margin: 0;
   padding: 0;
@@ -7,4 +8,80 @@
 a {
   text-decoration: none;
   color: inherit;
+}
+body {
+  overflow-x: hidden;
+}
+.main {
+  font-family: "Inter", sans-serif;
+  background-color: $main-bg;
+  color: $main-color;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.container {
+  display: flex;
+  padding: 20px;
+  width: 100%;
+  @media (max-width: 900px) {
+    width: 100%;
+  }
+  @media (max-width: 700px) {
+    display: flex;
+    justify-content: center;
+  }
+}
+.menuContainer {
+  width: 200px;
+  border-right: 1px solid $soft-bg;
+  @media (max-width: 1300px) {
+    width: 20%;
+  }
+  @media (max-width: 900px) {
+    width: 12%;
+  }
+  @media (max-width: 700px) {
+    display: none;
+    width: 200px;
+    .overLay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 5;
+      background-color: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+    }
+    &.active {
+      display: flex;
+      position: fixed;
+      top: 50px;
+      right: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: 10;
+      justify-content: center;
+    }
+  }
+}
+.contentContainer {
+  width: 100%;
+  @media (max-width: 1300px) {
+    width: 80%;
+  }
+  @media (max-width: 900px) {
+    width: 85%;
+  }
+  @media (max-width: 700px) {
+    display: flex;
+    justify-content: center;
+    width: 95%;
+  }
+}
+.recharts-wrapper,
+.recharts-surface {
+  outline: none !important;
 }

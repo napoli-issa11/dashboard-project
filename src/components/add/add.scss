@@ -1,0 +1,111 @@
+@import "../../styles//variables.scss";
+ .add{
+    width: 100%;
+    position: relative;
+    .lay{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        z-index: 5;
+        left: 0;
+        top: 0;
+        background-color: rgb(0,0,0, 0.3);
+        backdrop-filter: blur(30px);
+    }
+        .showMessage{
+        position: absolute;
+        z-index: 11;
+        backdrop-filter: blur(20px);
+        width: 500px;
+        padding: 20px;
+        height: 100px;
+        top: 10%;
+        margin-bottom: 20px;
+        background-color: rgb(0,0,0, 0.5);
+        border-radius: 5px;
+        }
+        .box{
+            position: absolute;
+            background-color: $main-bg;
+            width: 500px;
+            padding: 20px;
+            height: auto;
+            z-index: 10;
+            @media(max-width: 650px){
+                width: 500px;
+            }
+            @media(max-width: 580px){
+                width: 400px;
+            }
+            @media(max-width: 500px){
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                top: -100px;
+                width: 92%;
+            }
+            .close{
+                position: absolute;
+                top: 5px;
+                right: 10px;
+                cursor: pointer;
+                font-size: 20px;
+            }
+            h2{
+                margin-bottom: 20px;
+            }
+            form{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                @media(max-width: 500px){
+                    gap: 20px 5px;
+                }
+                    .item{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 3px;
+                    margin-bottom: 5px;
+                    margin-left: auto;
+                    margin-right: auto;
+                    label{
+                    margin-top: 5px;
+                   }
+                   input{
+                    background-color: transparent;
+                    outline: none;
+                    padding: 8px;
+                    border: 1px solid $main-color;
+                    color: white;
+                    @media(max-width: 580px){
+                        width: 125px;
+                    }
+                    @media(max-width: 500px){
+                        width: 125px;
+                    }
+                } 
+                }
+              button{
+                display: block;
+                width: 80%;
+                padding: 8px;
+                border-radius: 5px;
+                border: none;
+                cursor: pointer;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 20px;
+                @media(max-width: 580px){
+                    margin-top: 30px;
+                }
+                @media(max-width: 500px){
+                    margin-top: 8px;
+                }
+            }  
+            }
+        }
+}
+

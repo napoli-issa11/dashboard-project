@@ -1,0 +1,16 @@
+@import "../../styles/variables.scss";
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    span{
+        font-size: 12px;
+        @media (max-width: 400px){
+            font-size: 8px;
+        }
+    }
+    & :last-child{
+        color: $soft-color;
+    }
+}
